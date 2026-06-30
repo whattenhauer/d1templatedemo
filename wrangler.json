@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "d1templatedemo",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "548737d3-62f4-490d-b76c-f6cbe524b3f9",
+			"database_name": "HattNetW1"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
